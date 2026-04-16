@@ -116,7 +116,7 @@ function clearLines(board: Board): { board: Board; linesCleared: number; score: 
 
 function checkGameOver(board: Board): boolean {
   for (let x = 0; x < BOARD_WIDTH; x++) {
-    if (board[0][x] !== null) {
+    if (board[0][x] !== 0) {
       return true;
     }
   }
